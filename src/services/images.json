@@ -1,0 +1,88 @@
+[
+  {
+    "artist": "kendrick_lamar",
+    "image": "/images/artists/kendrick_lamar/self/s1.jpg"
+  },
+  {
+    "artist": "kendrick_lamar",
+    "image": "/images/artists/kendrick_lamar/self/s2.webp"
+  },
+  {
+    "artist": "kendrick_lamar",
+    "image": "/images/artists/kendrick_lamar/self/s3.webp"
+  },
+  {
+    "artist": "kendrick_lamar",
+    "image": "/images/artists/kendrick_lamar/self/s4.webp"
+  },
+  {
+    "artist": "kendrick_lamar",
+    "image": "/images/artists/kendrick_lamar/self/s5.jpg"
+  },
+  {
+    "artist": "kendrick_lamar",
+    "image": "/images/artists/kendrick_lamar/self/s6.jpg"
+  },
+  {
+    "artist": "kendrick_lamar",
+    "image": "/images/artists/kendrick_lamar/self/s7.jpg"
+  },
+
+  {
+    "artist": "the_weeknd",
+    "image": "/images/artists/the_weeknd/self/s1.avif"
+  },
+  {
+    "artist": "the_weeknd",
+    "image": "/images/artists/the_weeknd/self/s2.pjpeg"
+  },
+  {
+    "artist": "the_weeknd",
+    "image": "/images/artists/the_weeknd/self/s3.jpg"
+  },
+  {
+    "artist": "the_weeknd",
+    "image": "/images/artists/the_weeknd/self/s4.webp"
+  },
+  {
+    "artist": "the_weeknd",
+    "image": "/images/artists/the_weeknd/self/s5.webp"
+  },
+  {
+    "artist": "the_weeknd",
+    "image": "/images/artists/the_weeknd/self/s6.avif"
+  },
+  {
+    "artist": "the_weeknd",
+    "image": "/images/artists/the_weeknd/self/s7.webp"
+  },
+
+  {
+    "artist": "playboy_carty",
+    "image": "/images/artists/play_boy_carty/self/s1.jpg"
+  },
+  {
+    "artist": "playboy_carty",
+    "image": "/images/artists/play_boy_carty/self/s2.jpg"
+  },
+  {
+    "artist": "playboy_carty",
+    "image": "/images/artists/play_boy_carty/self/s3.jpg"
+  },
+  {
+    "artist": "playboy_carty",
+    "image": "/images/artists/play_boy_carty/self/s4.webp"
+  },
+  {
+    "artist": "playboy_carty",
+    "image": "/images/artists/play_boy_carty/self/s5.jpg"
+  },
+  {
+    "artist": "playboy_carty",
+    "image": "/images/artists/play_boy_carty/self/s6.jpg"
+  },
+  {
+    "artist": "playboy_carty",
+    "image": "/images/artists/play_boy_carty/self/s7.jpg"
+  }
+]

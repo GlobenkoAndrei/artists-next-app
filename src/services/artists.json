@@ -1,0 +1,55 @@
+[
+   {
+      "artist": "the_weeknd",
+      "name": "The Weeknd",
+      "birthdate": "1990-02-16",
+      "age": 36,
+      "albums": 6,
+      "genres": [
+         "R&B",
+         "pop",
+         "alternative R&B",
+         "electropop"
+      ],
+      "spotify_monthly_listeners": 120500000,
+      "spotify_link": "https://open.spotify.com/artist/1Xyo4u8uXC1ZmMpatF05PJ",
+      "apple_music_link": "https://music.apple.com/us/artist/the-weeknd/479756766",
+      "passport": "/images/artists/the_weeknd/passport/passport.jpeg",
+      "passport_background": "/images/artists/the_weeknd/passport/passport_background.webp"
+   },
+   {
+      "artist": "playboy_carty",
+      "name": "PLayboi Carti",
+      "birthdate": "1996-09-13",
+      "age": 29,
+      "albums": 4,
+      "genres": [
+         "hip hop",
+         "trap",
+         "rage",
+         "cloud rap"
+      ],
+      "spotify_monthly_listeners": 60000000,
+      "spotify_link": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD",
+      "apple_music_link": "https://music.apple.com/us/artist/playboi-carti/1037780975",
+      "passport": "/images/artists/play_boy_carty/passport/passport.webp",
+      "passport_background": "/images/artists/play_boy_carty/passport/passport_background.jpg"
+   },
+   {
+      "artist": "kendrick_lamar",
+      "name": "Kendrick Lamar",
+      "birthdate": "1987-06-17",
+      "age": 38,
+      "albums": 6,
+      "genres": [
+         "hip hop",
+         "conscious rap",
+         "west coast hip hop"
+      ],
+      "spotify_monthly_listeners": 76200000,
+      "spotify_link": "https://open.spotify.com/artist/2YZyLoL8N0Wb9xBt1NhZWg",
+      "apple_music_link": "https://music.apple.com/us/artist/kendrick-lamar/368183298",
+      "passport": "/images/artists/kendrick_lamar/passport/passport.webp",
+      "passport_background": "/images/artists/kendrick_lamar/passport/spassport_background.jpg"
+   }
+]

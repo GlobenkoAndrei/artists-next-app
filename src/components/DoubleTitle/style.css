@@ -1,0 +1,25 @@
+.double-title {
+   margin: 0px 0 120px 0;
+   position: relative;
+   text-align: center;
+   text-transform: uppercase;
+   font-weight: bold;
+   font-family: sans-serif;
+}
+
+.double-title__first-word {
+   color: var(--color-main);
+   font-size: 230px;
+}
+
+.double-title__second-work {
+   position: absolute;
+   left: 50%;
+   top: 50%;
+   transform: translateX(-50%);
+   z-index: 2;
+   color: transparent;
+   /* color: var(--page-background); */
+   font-size: 200px;
+   -webkit-text-stroke: 5px var(--color-hover)
+}

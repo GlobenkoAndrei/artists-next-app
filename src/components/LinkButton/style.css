@@ -1,0 +1,57 @@
+.link-button {
+   height: 45px;
+   background: rgba(90, 87, 87, 0.332);
+   border-radius: 60px;
+   display: flex;
+   align-items: center;
+   border: 1px solid rgba(33, 33, 33, 0.333);
+   position: relative;
+   box-sizing: content-box;
+   overflow: hidden;
+}
+
+.link-button__hover {
+   position: absolute;
+   top: 0;
+   left: -100%;
+   width: 100%;
+   height: 100%;
+   background: rgb(33, 227, 88);
+   transition: all 0.4s ease;
+}
+
+.link-button__icon-icon {
+   background: white;
+   border-radius: 50%;
+   scale: 1.6;
+}
+
+.like-button__icon {
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   padding: 5px;
+   height: 45px;
+   aspect-ratio: 1/1;
+   border-radius: 50%;
+   position: relative;
+   z-index: 2;
+}
+
+.like-button__label {
+   padding: 5px 15px 5px 10px;
+   display: flex;
+   align-items: center;
+   color: var(--title-color);
+   text-transform: capitalize;
+   position: relative;
+   z-index: 2;
+}
+
+.link-button:hover {
+   cursor: pointer;
+}
+
+.link-button:hover .link-button__hover {
+   left: 0%;
+}

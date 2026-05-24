@@ -1,0 +1,81 @@
+.top-concerts__content {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   gap: 20px;
+}
+
+.concert {
+   display: grid;
+   grid-template-columns: 50% 1fr;
+   gap: 30px;
+   transition: all 0.3s ease;
+   background: rgba(58, 57, 57, 0.51);
+}
+
+.concert__video {
+   position: relative;
+   width: 100%;
+   aspect-ratio: 3/2;
+   overflow: hidden;
+}
+
+.concert__video img {
+   position: absolute;
+   object-fit: cover;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+}
+
+.concert__video-icon {
+   position: absolute;
+   z-index: 2;
+   color: whitesmoke;
+   border-radius: 50%;
+   background-color: var(--page-background);
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   width: 20px;
+   aspect-ratio: 1/1;
+   scale: 2.5;
+   font-size: 30px;
+   transition: all 0.3s ease;
+}
+
+.concert__video:hover .concert__video-icon {
+   background-color: var(--color-main);
+}
+
+.concert__info {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   gap: 20px;
+}
+
+.concert__artist,
+.concert__place,
+.concert__year,
+.concert__visitors {
+   font-size: 16px;
+   text-transform: capitalize;
+}
+
+.concert__artist {
+   color: var(--color-main);
+   font-weight: bold;
+}
+
+.concert__place {
+   color: var(--title-color);
+}
+
+.concert__year,
+.concert__visitors {
+   color: var(--text-color);
+}

@@ -1,0 +1,47 @@
+@import url('../utils/null-style/style.css');
+@import url('../utils/variables.css');
+
+.wrapper {
+   width: 100vw;
+   min-height: 100vh;
+   display: flex;
+   flex-direction: column;
+   top: 0;
+   left: 0;
+   background: var(--page-background);
+   font-family: "dm sans";
+   scroll-behavior: smooth;
+   overflow: hidden;
+}
+
+.container {
+   width: 1200px;
+   margin: 0 auto;
+}
+
+.image-wrapper {
+   width: 100%;
+   position: relative;
+}
+
+.image-wrapper::after {
+   position: absolute;
+   content: '';
+   bottom: 30%;
+   left: 50%;
+   transform: translateX(-50%);
+   background: var(--dark-shadow-color);
+   width: 0;
+   height: 0;
+   border-radius: 50%;
+   box-shadow: 0 140px 130px 100px var(--dark-shadow-color);
+}
+
+.big-title {
+   text-align: center;
+   font-size: 220px;
+   color: var(--color-main);
+   font-weight: bold;
+   text-transform: uppercase;
+   margin-bottom: 40px;
+}

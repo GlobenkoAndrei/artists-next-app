@@ -1,0 +1,79 @@
+[
+  {
+    "artist": "kendrick_lamar",
+    "album_name": "damn.",
+    "album_image": "./images/artists/kendrick_lamar/albums/damn..jpg"
+  },
+  {
+    "artist": "kendrick_lamar",
+    "album_name": "GNX",
+    "album_image": "./images/artists/kendrick_lamar/albums/gnx.webp"
+  },
+  {
+    "artist": "kendrick_lamar",
+    "album_name": "Section.80",
+    "album_image": "./images/artists/kendrick_lamar/albums/section_80.jpg"
+  },
+  {
+    "artist": "kendrick_lamar",
+    "album_name": "To Pimp a Butterfly",
+    "album_image": "./images/artists/kendrick_lamar/albums/to_pimp_a_butterfly.webp"
+  },
+
+  {
+    "artist": "playboy_carty",
+    "album_name": "Die Lit",
+    "album_image": "./images/artists/play_boy_carty/albums/die_lit.jpg"
+  },
+  {
+    "artist": "playboy_carty",
+    "album_name": "In Abundance",
+    "album_image": "./images/artists/play_boy_carty/albums/in_abundence.jpg"
+  },
+  {
+    "artist": "playboy_carty",
+    "album_name": "Whole Lotta Red",
+    "album_image": "./images/artists/play_boy_carty/albums/Whole_Lotta_Red.png"
+  },
+  {
+    "artist": "playboy_carty",
+    "album_name": "Playboi Carti",
+    "album_image": "./images/artists/play_boy_carty/albums/playboy_carti.webp"
+  },
+  {
+    "artist": "playboy_carty",
+    "album_name": "I am music",
+    "album_image": "./images/artists/play_boy_carty/albums/a0780133564_10.jpg"
+  },
+
+  {
+    "artist": "the_weeknd",
+    "album_name": "After Hours",
+    "album_image": "./images/artists/the_weeknd/albums/after_hours.jpg"
+  },
+  {
+    "artist": "the_weeknd",
+    "album_name": "House of Balloons",
+    "album_image": "./images/artists/the_weeknd/albums/house_of_balloons.png"
+  },
+  {
+    "artist": "the_weeknd",
+    "album_name": "Hurry Up Tomorrow",
+    "album_image": "./images/artists/the_weeknd/albums/hurry_up_tomorrow.jpeg"
+  },
+  {
+    "artist": "the_weeknd",
+    "album_name": "Live at SoFi Stadium",
+    "album_image": "./images/artists/the_weeknd/albums/live_at_SoFi_stadium.jpeg"
+  },
+  {
+    "artist": "the_weeknd",
+    "album_name": "Starboy",
+    "album_image": "./images/artists/the_weeknd/albums/starboy.jpg"
+  },
+  {
+    "artist": "the_weeknd",
+    "album_name": "The Dawn FM Experience",
+    "album_image": "./images/artists/the_weeknd/albums/the_dawn_fm_experiance.webp"
+  }
+]

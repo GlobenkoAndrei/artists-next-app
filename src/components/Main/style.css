@@ -1,0 +1,10 @@
+.main {
+   display: flex;
+   flex-direction: column;
+   gap: 100px;
+   flex: 1 1 auto;
+}
+
+.main.padding {
+   padding-top: 150px;
+}

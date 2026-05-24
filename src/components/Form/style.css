@@ -1,0 +1,52 @@
+.form {
+   width: 400px;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.form__title {
+   font-size: 30px;
+   color: var(--color-main);
+   font-weight: bold;
+   text-align: center;
+   margin: 0px 0px 20px 0px;
+}
+
+.input-field {
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+}
+
+.input-field__name {
+   text-transform: capitalize;
+   font-size: 16px;
+   color: var(--text-color);
+}
+
+.input-field__input {
+   background-color: transparent;
+   padding: 12px 20px;
+   border-radius: 60px;
+   border: 1px solid var(--text-color);
+   color: whitesmoke;
+   font-size: 16px;
+}
+.form__button{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 15px;
+   border-radius: 60px;
+   padding: 12px 25px;
+   cursor: pointer;
+   text-transform: capitalize;
+   background-color: var(--color-main);
+   color: var(--title-color);
+   transition: all 0.3s ease;
+   margin: 20px 0px 0px 0px;
+}
+.form__button:hover{
+   background-color: var(--color-hover);
+}

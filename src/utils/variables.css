@@ -1,0 +1,13 @@
+:root {
+   --page-background: #1e2124;
+   --color-main: #F63049;
+   --color-hover: #D02752;
+   --color-dark: #8A244B;
+   --color-main-opacity20: #f6304a38;
+   --color-main-opacity40: #f6304a62;
+
+   --text-color: rgb(151, 150, 150);
+   --title-color: rgb(234, 234, 234);
+   --shadow-color: rgb(146, 146, 146);
+   --dark-shadow-color: rgb(10, 10, 10);
+}

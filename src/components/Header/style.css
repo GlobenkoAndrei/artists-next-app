@@ -1,0 +1,114 @@
+.header {
+   min-height: 100vh;
+   width: 1200px;
+   margin: 0 auto;
+   display: flex;
+   align-items: center;
+   position: relative;
+   justify-content: end;
+}
+
+.header-decor {
+   position: absolute;
+   top: 0;
+   left: 40%;
+   transform: translateX(-50%);
+   width: 50%;
+   height: 100%;
+}
+
+.header-decor-shadow {
+   width: 100%;
+   height: 100%;
+   top: 0;
+   left: 0;
+   position: relative;
+}
+
+.header-decor-shadow::after {
+   position: absolute;
+   content: '';
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background: radial-gradient(#1e2124d8 10%, #1e2124f9 60%, #1e2124 80%, #1e2124 100%);
+}
+
+.header-decor-shadow img {
+   width: 100%;
+   height: 100%;
+   top: 0;
+   left: 0;
+   object-fit: cover;
+}
+
+.header__passport {
+   width: 40vw;
+   aspect-ratio: 1/1;
+   position: relative;
+   overflow: hidden;
+   border-radius: 50%;
+   border: 10px solid rgb(197, 196, 196);
+   /* box-shadow: 0 0 100px 100px rgba(0, 0, 0, 0.301); */
+   box-shadow: 0 0 100px 100px rgba(219, 218, 218, 0.278);
+   z-index: 5;
+}
+
+.header__passport img {
+   position: absolute;
+   object-fit: cover;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+}
+
+.header__content {
+   position: absolute;
+   width: 100%;
+   height: 100%;
+   display: flex;
+   align-items: center;
+   z-index: 2;
+}
+
+.header__side {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.header__artist-name {
+   color: white;
+   font-size: 40px;
+   font-weight: bold;
+}
+
+.header__artist-birthdate,
+.header__artist-age,
+.header__artist-albums,
+.header__artist-listeners {
+   font-size: 20px;
+   color: var(--title-color);
+}
+
+.header__artist-genres {
+   margin: 20px 0;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 10px;
+   max-width: 300px;
+}
+
+.header__artist-genre {
+   color: var(--color-main);
+   border: 2px solid var(--color-main);
+   padding: 8px 20px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 16px;
+   text-transform: capitalize;
+   border-radius: 60px;
+}

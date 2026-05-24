@@ -1,0 +1,89 @@
+[
+   {
+      "id": 1,
+      "category": "hoodies",
+      "name": "Starboy Oversized Hoodie",
+      "artist": "The Weeknd",
+      "price": 89,
+      "sizes": [
+         "XS",
+         "S",
+         "M",
+         "L",
+         "XL",
+         "XXL"
+      ],
+      "badge": "Best Seller",
+      "image": "/images/shop/starboi_hoodie.webp"
+   },
+   {
+      "id": 2,
+      "category": "tees",
+      "name": "After Hours Tour Tee",
+      "artist": "The Weeknd",
+      "price": 45,
+      "sizes": [
+         "S",
+         "M",
+         "L",
+         "XL"
+      ],
+      "badge": "Limited",
+      "image": "/images/shop/after_hours_tee.jpg"
+   },
+   {
+      "id": 3,
+      "category": "hoodies",
+      "name": "Whole Lotta Red Zip-Up",
+      "artist": "Playboi Carti",
+      "price": 95,
+      "sizes": [
+         "S",
+         "M",
+         "L",
+         "XL",
+         "XXL"
+      ],
+      "badge": "New Drop",
+      "image": "/images/shop/wlr_hoodie.webp"
+   },
+   {
+      "id": 4,
+      "category": "accessories",
+      "name": "Opium Cross Chain",
+      "artist": "Playboi Carti",
+      "price": 35,
+      "sizes": [
+         "One Size"
+      ],
+      "badge": "Exclusive",
+      "image": "/images/shop/opium_chain_cross.webp"
+   },
+   {
+      "id": 5,
+      "category": "tees",
+      "name": "GNX World Tour Tee",
+      "artist": "Kendrick Lamar",
+      "price": 50,
+      "sizes": [
+         "S",
+         "M",
+         "L",
+         "XL"
+      ],
+      "badge": "Tour Exclusive",
+      "image": "/images/shop/gnx_world_tour_tee.jpg"
+   },
+   {
+      "id": 6,
+      "category": "accessories",
+      "name": "Damn. Snapback Cap",
+      "artist": "Kendrick Lamar",
+      "price": 38,
+      "sizes": [
+         "One Size"
+      ],
+      "badge": null,
+      "image": "/images/shop/damn_cap.avif"
+   }
+]

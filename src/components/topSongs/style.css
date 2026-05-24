@@ -1,0 +1,61 @@
+.top-songs {
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   position: relative;
+}
+
+.top-songs::after {
+   position: absolute;
+   content: '';
+   bottom: 30%;
+   left: 70%;
+   width: 0;
+   height: 0;
+   border-radius: 50%;
+   box-shadow: 0 100px 180px 140px rgba(9, 9, 9, 0.19);
+}
+
+.top-songs::before {
+   position: absolute;
+   content: '';
+   bottom: 50%;
+   left: 20%;
+   width: 0;
+   height: 0;
+   border-radius: 50%;
+   box-shadow: 0 140px 130px 140px rgba(203, 202, 202, 0.054);
+}
+
+.top-songs>.song:not(:last-child) {
+   padding-bottom: 16px;
+   border-bottom: 1px solid rgb(69, 69, 69);
+}
+
+.song {
+   position: relative;
+   display: grid;
+   grid-template-columns: 30px 20% 10% 1fr;
+   gap: 10px;
+   z-index: 2;
+}
+
+.song>* {
+   align-self: center;
+}
+
+.song__place {
+   color: white;
+   font-size: 22px;
+}
+
+.song__name {
+   font-size: 18px;
+   color: var(--title-color);
+}
+
+.song__album,
+.song__year {
+   font-size: 16px;
+   color: var(--text-color);
+}
